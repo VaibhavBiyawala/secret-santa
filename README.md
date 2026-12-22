@@ -1,4 +1,4 @@
-# Heli's Secret Santa Website
+# Secret Santa Website
 
 A small, mobile-friendly Christmas surprise webpage with three sections:
 1. Welcome and Christmas greeting
@@ -9,10 +9,9 @@ A small, mobile-friendly Christmas surprise webpage with three sections:
 - `index.html` – webpage content and structure
 - `styles.css` – visual design and responsive layout
 - `script.js` – small section entrance effect
-- `assets/` – optional images (currently intentionally empty)
 
 ## Publish free using GitHub Pages
-1. Create a new GitHub repository, for example `heli-secret-santa`.
+1. Create a new GitHub repository, for example `secret-santa`.
 2. Upload `index.html`, `styles.css`, `script.js`, and the `assets` folder to the repository root.
 3. Open the repository's **Settings → Pages**.
 4. Under **Build and deployment**, select **Deploy from a branch**.
